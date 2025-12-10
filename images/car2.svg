@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+    <defs>
+        <linearGradient id="suv1Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#ea4335;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#fbbc04;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="url(#suv1Gradient)"/>
+    <ellipse cx="600" cy="150" rx="100" ry="80" fill="rgba(255,255,255,0.15)"/>
+    <ellipse cx="200" cy="400" rx="120" ry="100" fill="rgba(255,255,255,0.1)"/>
+    <text x="400" y="300" font-family="Arial, sans-serif" font-size="48" fill="white" text-anchor="middle" font-weight="bold">🏎️ SUV Premium</text>
+    <text x="400" y="370" font-family="Arial, sans-serif" font-size="20" fill="rgba(255,255,255,0.9)" text-anchor="middle">Performa & Kenyamanan</text>
+    <rect x="100" y="480" width="600" height="70" fill="rgba(0,0,0,0.2)" rx="10"/>
+    <text x="400" y="525" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle">Fitur Keselamatan Lengkap • Teknologi Terkini</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+    <defs>
+        <linearGradient id="workshopFullGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#34a853;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#1a73e8;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="url(#workshopFullGradient)"/>
+    <ellipse cx="200" cy="200" rx="120" ry="100" fill="rgba(255,255,255,0.1)"/>
+    <ellipse cx="650" cy="400" rx="130" ry="110" fill="rgba(255,255,255,0.08)"/>
+    <text x="400" y="300" font-family="Arial, sans-serif" font-size="48" fill="white" text-anchor="middle" font-weight="bold">🏢 OtoCare Workshop</text>
+    <text x="400" y="370" font-family="Arial, sans-serif" font-size="20" fill="rgba(255,255,255,0.9)" text-anchor="middle">Tempat Terpercaya untuk Kendaraan Anda</text>
+    <rect x="100" y="480" width="600" height="75" fill="rgba(255,255,255,0.12)" rx="10"/>
+    <text x="400" y="525" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle">Kualitas Terjamin • Harga Bersaing • Pelayanan Ramah</text>
+</svg>

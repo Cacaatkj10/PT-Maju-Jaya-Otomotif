@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+    <defs>
+        <linearGradient id="serviceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#4285f4;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#1a73e8;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="url(#serviceGradient)"/>
+    <rect x="150" y="150" width="500" height="300" fill="rgba(255,255,255,0.15)" rx="20"/>
+    <text x="400" y="280" font-family="Arial, sans-serif" font-size="48" fill="white" text-anchor="middle" font-weight="bold">🔧 Servis Lengkap</text>
+    <text x="400" y="360" font-family="Arial, sans-serif" font-size="20" fill="rgba(255,255,255,0.9)" text-anchor="middle">Bengkel Resmi • Teknisi Bersertifikat</text>
+    <rect x="100" y="480" width="600" height="75" fill="rgba(0,0,0,0.2)" rx="10"/>
+    <text x="400" y="525" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle">Peralatan Modern • Spare Part Original • Garansi Perbaikan</text>
+</svg>
